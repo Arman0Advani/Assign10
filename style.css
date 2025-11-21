@@ -1,0 +1,29 @@
+h1{
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button001{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    color: black;
+    font-family: cursive;
+    height: 200px;
+    border: 5px solid rgb(0, 0, 0);
+    font-size: 40px;
+    transition: 3s;
+}
+.div00{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.div00 :hover{
+background-color: black;
+width: 500px;
+border: 2px solid red;
+color: red;
+box-shadow: 2px 5px 5px 10px red;
+}
